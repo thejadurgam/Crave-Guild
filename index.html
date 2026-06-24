@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page galleryPage">
+        <div class="header1">
+        <div class="companyName">
+            <img src="images/fork and knife.png" alt="Company Logo" width="35px" height="25px">
+            <h2>Flavor Fiesta</h2>
+        </div>
+        <div class="navButtons">
+            <button class="addRecipe" style="display: none; justify-content: right;">+ Add Recipe</button>
+            <button id="login-page">Login</button>
+            <button id="register">Register</button>
+        </div>
+    </div>
+    <div class="recipeBody">
+        <section class="caption">
+            <h1>Discover Your Next Favorite Meal</h1>
+            <p>Search and share amazing recipes from around the world</p>
+            <div class="searchSection">
+                <div class="searchBar">
+                <button style="border: none; background-color: white;">🔍
+                <input type="text" placeholder="Search for recipes, ing" style="border: none;">
+                </button>
+            </div>
+            <div class="filters">
+                <button class="active">All</button>
+                <button class="active1">Italian</button>
+                <button class="active1">Indian</button>
+                <button class="active1">Mexican</button>
+                <button class="active1">Asian</button>
+                <button class="active1">American</button>
+            </div>
+            </div>
+        </section>
+            <p class="recipe-count" style="color: rgb(111, 110, 110); margin-top: 100px; margin-bottom: 0;">showing 3 of 3 recipes</p>
+        <section class="recipe-cards">
+            <div class="recipeCard1">
+                <div id="image">
+                    <img src="images/Spaghetti.jpg" alt="Spaghetti" width="255px" height="260px" style="border-top-left-radius: 20px; border-top-right-radius: 20px;">
+                </div>
+                <diV class="recipeDetails">
+                    <h3><strong>Spaghetti Carbonara</strong></h3>
+                    <p style="color: rgb(84, 83, 83); font-size: small;"><i>by Marco Romano</i></p>
+                    <a href="#" id="cuisineType">Italian</a>
+                    <div class="list">
+                        <p>🍴 4 ingredients</p>
+                        <p>📋 4 steps</p>
+                    </div>
+                    <div class="share">
+                        <p>🖤 43</p>
+                        <p>🔗 Share</p>
+                    </div>
+                </diV>
+            </div>
+            <div class="recipeCard2">
+                <div id="image">
+                    <img src="images/Chicken-Tikka-Masala.jpg" alt="Chicken Tikka Masala" width="255px" height="265px"style="border-top-left-radius: 20px; border-top-right-radius: 20px;">
+                </div>
+                <diV class="recipeDetails">
+                    <h3><strong>Chicken Tikka Masala</strong></h3>
+                    <p style="color: rgb(84, 83, 83); font-size: small;"><i>by Priya Sharma</i></p>
+                    <a href="" id="cuisineType">Indian</a>
+                    <div class="list">
+                        <p>🍴 3 ingredients</p>
+                        <p>📋 3 steps</p>
+                    </div>
+                    <div class="share">
+                        <p>🖤 52</p>
+                        <p>🔗 Share</p>
+                    </div>
+                </diV>
+            </div>
+        </section>
+    </div>
+    </div>
+    <div class="page createPage">
+        <div class="header2">
+        <div class="companyName">
+            <img src="images/fork and knife.png" alt="Company Logo" width="35px" height="25px">
+            <h2>Flavor Fiesta</h2>
+        </div>
+        <button class="back">⬅ Back</button>
+    </div>
+    <div class="recipeBody">
+        <diV class="titleRecipe">
+            <h2>Create Your Recipe</h2>
+            <p>Share your culinary creation with the FlavorFiesta community</p>
+            <div id="basicInfo">
+                <h4>ℹ️ Basic Information</h4>
+                <br>
+                <h5>Recipe Title *</h5>
+                <input type="text" placeholder="eg., Grandma's Secret Choclate Chip Cookies" id="cookie">
+            </div>
+            <div class="totalSection">
+                <div class="sections">
+                <div id="section">
+                    <p style="color: rgb(12, 12, 12); font-size: small; font-weight: bolder; margin-bottom: 10px;">Your Name *</p>
+                    <input type="text" placeholder="e.g., Jane Doe" id="input-type" style="width: 400px; height: 40px;border: 1px solid lightgray;">
+                </div>
+                <div id="section">
+                    <p style="color: rgb(12, 12, 12); font-size: small; font-weight: bolder; margin-bottom: 10px;">Cuisine Type *</p>
+                    <select id="newCuisine" required>
+                        <option value=""><b>Select cuisine...</b></option>
+                        <option>Italian</option>
+                        <option>Indian</option>
+                        <option>Mexican</option>
+                        <option>German</option>
+                        <option>Asian</option>
+                        <option>American</option>
+                    </select>
+                </div>
+                </div>
+                <div class="text">
+                    <h5 style="margin-top: 15px;">Short Description</h5>
+                    <textarea id="textArea" placeholder="Describe your recipe in a sentence or two."></textarea>
+                </div>
+            </div>
+            <div id="basicInfo-recipe">
+                <h4>ℹ️ Recipe Details</h4>
+                <div class="timesSection">
+                    <div id="times">
+                        <p style="font-size: small;">Prep Time</p>
+                        <input type="text" placeholder="eg., 15 mins" id="prepTime" style= "height: 40px; width: 275px; border: 1px solid lightgray; border-radius: 5px;">
+                    </div>
+                    <div id="times">
+                        <p style="font-size: small;">Cook Time</p>
+                        <input type="text" placeholder="eg., 30 mins" id="cookTime" style="height: 40px; width: 275px; border: 1px solid lightgray; border-radius: 5px;">
+                    </div>
+                    <div id="times">
+                        <p style="font-size: small;">Servings</p>
+                        <input type="text" placeholder="eg., 4 people" id="servings" style="height: 40px; width: 275px; border: 1px solid lightgray; border-radius: 5px;">
+                    </div>
+                </div>
+                <div class="difficulty">
+                    <h5>Difficulty Level</h5>
+                    <select required style="width: 99%; height: 40px; border: 1px solid lightgray; border-radius: 5px; padding: 5px; margin-bottom: 30px;">
+                        <option id="option" value=""><b>Select difficulty...</b></option>
+                        <option>Hard</option>
+                        <option>Medium</option>
+                        <option>Easy</option>
+                    </select>
+                </div>
+            </div>
+            <div class="ingredients">
+                <h4>🥣 Ingredients</h4>
+                <div class="ing-type">
+                    <input type="text" placeholder="1 cup" style="width: 125px; height: 40px; border: 1px solid lightgray; border-radius: 5px; padding: 10px;">
+                    <input type="text" placeholder="e.g., all purpose flour" style="width: 725px; height: 40px; border: 1px solid lightgray; border-radius: 5px; padding: 10px;">
+                </div>
+                <button id="add-ing">+ Add Ingredient</button>
+            </div>
+            <div class="instruct-recipe">
+                <h4>📋 Instructions</h4>
+                <div class="textClass">
+                    <p>1️⃣</p>
+                    <textarea id="textArea1" placeholder="Describe these steps..."></textarea>
+                </div>
+                <button id="add-step">+ Add Step</button>
+            </div>
+            <div class="optional">
+                <h4>💡 Optional Details</h4>
+                <p>Chef's tips</p>
+                <textarea id="tips" placeholder="Share any helpful tips, substitutions, or tricks..."></textarea>
+            </div>
+            <div class="diet">
+                <p>Dietary Information</p>
+                <div id="labelCheck">
+                    <label><input type="checkbox" id="labelInput"> Vegetation</label>
+                    <label><input type="checkbox" id="labelInput"> Vegan</label>
+                    <label><input type="checkbox" id="labelInput"> Glutan-Free</label>
+                    <label><input type="checkbox" id="labelInput"> Dairy-Free</label>
+                </div>
+            </div>
+            <button id="create-recipe">✅ Create Recipe</button>
+        </diV>
+    </div>
+    </div>
+    <div class="page detailPage">
+        <div class="header3">
+            <div class="companyName">
+            <img src="images/fork and knife.png" alt="Company Logo" width="35px" height="25px">
+            <h2>FlavorFiesta</h2>
+            </div>
+            <div class="navButtons">
+            <button class="backBtn">← Back</button>
+            </div>
+        </div>
+        <section class="recipe-sec">
+            <div class="recipeImage">
+            <img src="images/Chicken-Tikka-Masala.jpg" alt="Chicken Tikka Masala" width="300px" height="320px" style="border-radius: 20px;">
+            </div>
+            <div class="recipeHeader">
+            <h1>Chicken Tikka Masala</h1>
+            <div style="color: white; margin-bottom: 20px;"><i>by Priya Sharma</i></div>
+            <a href="#" class="tag">Indian</a>
+            <div class="like-share">
+                <button class="likeBtn">🤍 Like</button>
+                <button class="shareBtn">🔗 Share</button>
+            </div>
+            </div>
+        </section>
+        <div class="recipeContent">
+            <div class="leftSection">
+            <div class="card">
+                <h3>📖 Description</h3>
+                <p>A popular curried dish of roasted chicken chunks in a spicy sauce.</p>
+            </div>
+            <div class="card">
+                <h3>🧾 Ingredients</h3>
+                <p id="p-card">500g chicken breast</p>
+                <p id="p-card">1 cup yogurt</p>
+                <p id="p-card">2 tbsp garam masala</p>
+            </div>
+            <div class="card">
+                <h3>📝 Instructions</h3>
+                <p id="p-card">1️⃣ Marinate chicken.</p>
+                <p id="p-card">2️⃣ Grill chicken.</p>
+                <p id="p-card">3️⃣ Make sauce and combine.</p>
+            </div>
+            <div class="card">
+                <h3>💡 Chef's Tips</h3>
+                <p>Marinate the chicken overnight for best results.</p>
+            </div>
+            <div class="card">
+                <h3>💬 Comments</h3>
+                <textarea placeholder="Share your thoughts..."></textarea>
+                <button class="commentBtn">📮 Post Comment</button>
+                <hr>
+                <div class="comment">
+                <div id="commentDate">
+                    <p><strong>David K.</strong></p>
+                    <p>(16/03/2024)</p>
+                </div>
+                <p>Authentic flavors!</p>
+                </div>
+            </div>
+            </div>
+            <div class="rightSection">
+                <div class="card infoCard">
+                    <h3>Recipe Info</h3>
+                    <div class="pInfo-1">
+                        <div id="p-info1">
+                            <p style="color: rgb(31, 132, 233); font-size: x-large; font-weight: bolder;">30 mins</p>
+                            <p style="font-size: small;">Prep Time</p>
+                        </div>
+                        <div id="p-info2">
+                            <p style="color: rgb(31, 132, 233); font-size: x-large; font-weight: bolder;">25 mins</p>
+                            <p style="font-size: small;">Cook Time</p>
+                        </div>
+                    </div>
+                    <div class="pInfo-2">
+                        <div id="p-info3">
+                            <p style="color: rgb(31, 132, 233); font-size: x-large; font-weight: bolder;">4</p>
+                            <p style="font-size: small;">Servings</p>
+                        </div>
+                        <div id="p-info4">
+                            <p style="color: rgb(31, 132, 233); font-size: x-large; font-weight: bolder;">Medium</p>
+                            <p style="font-size: small;">Difficulty</p>
+                        </div>
+                    </div>
+                    <span class="tagGreen">Gluten-Free</span>
+                </div>
+                <div class="card infoCard">
+                    <h3>Recipe Stats</h3>
+                    <div class="pInfo-1">
+                        <div id="p-info1" style="padding-top: 30px; padding-bottom: 30px;">
+                            <p style="color: rgb(31, 132, 233); font-size: x-large; font-weight: bolder;">3</p>
+                            <p style="font-size: small;">Ingredients</p>
+                        </div>
+                        <div id="p-info2" style="padding-top: 30px; padding-bottom: 30px;">
+                            <p style="color: rgb(31, 132, 233); font-size: x-large; font-weight: bolder;">3</p>
+                            <p style="font-size: small;">Steps</p>
+                        </div>
+                    </div>
+                    <div class="pInfo-2">
+                        <div id="p-info3">
+                            <p style="color: rgb(31, 132, 233); font-size: x-large; font-weight: bolder;">38</p>
+                            <p style="font-size: small;">Likes</p>
+                        </div>
+                        <div id="p-info4">
+                            <p style="color: rgb(31, 132, 233); font-size: x-large; font-weight: bolder;">7</p>
+                            <p style="font-size: small;">Comments</p>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page loginPage">
+        <div class="header4">
+            <div class="companyName">
+                <img src="images/fork and knife.png" alt="Company Logo" width="35px" height="25px">
+                <h2>Flavor Fiesta</h2>
+            </div>
+            <button class="back">⬅ Back</button>
+        </div>
+        <div class="recipeBody">
+            <div class="login">
+                <h2>Welcome Back!</h2>
+                <div class="login-form">
+                    <div id="login-form1">
+                        <label><b>Email Address</b></label>
+                        <input type="text" placeholder="email" id="email" style="width: 300px; height: 50px;border: 2px solid lightgray; border-radius: 10px;">
+                    </div>
+                    <br>
+                    <div id="login-form2">
+                        <label><b>Password</b></label>
+                        <input type="password" placeholder="password" id="password" style="width: 300px; height: 50px;border: 2px solid lightgray; border-radius: 10px;">
+                    </div>
+                </div>
+                <button class="loginBtn">Login</button>
+                <P><a href="#" id="forgotPassword">Forget Password?</a></P>
+                <p>Don't have an account? <a href="#" id="noAcc">Register here</a></p>
+            </div>
+        </div>
+    </div>
+    <div class="page registerPage">
+        <div class="header5">
+            <div class="companyName">
+                <img src="images/fork and knife.png" alt="Company Logo" width="35px" height="25px">
+                <h2>Flavor Fiesta</h2>
+            </div>
+            <button class="back">⬅ Back</button>
+        </div>
+        <div class="recipeBody">
+            <div class="register">
+                <h2>Join FlavorFiesta</h2>
+                <div class="register-form">
+                    <div id="register-form1">
+                        <label><b>Full Name</b></label>
+                        <input type="text" placeholder="Your Name" id="name" style="width: 300px; height: 50px;border: 2px solid lightgray; border-radius: 10px;">
+                    </div>
+                    <br>
+                    <div id="register-form2">
+                        <label><b>Email Address</b></label>
+                        <input type="text" placeholder="email" id="register-email" style="width: 300px; height: 50px;border: 2px solid lightgray; border-radius: 10px;">
+                    </div>
+                    <br>
+                    <div id="register-form2">
+                        <label><b>Password</b></label>
+                        <input type="password" placeholder="password" id="register-password" style="width: 300px; height: 50px;border: 2px solid lightgray; border-radius: 10px;">
+                    </div>
+                </div>
+                <button class="createBtn">Create Account</button>
+                <p>Already have an account? <a href="#" id="already-log">Login here</a></p>
+            </div>
+        </div>
+    </div>
+    <div class="page resetPassword">
+        <div class="header5">
+            <div class="companyName">
+                <img src="images/fork and knife.png" alt="Company Logo" width="35px" height="25px">
+                <h2>Flavor Fiesta</h2>
+            </div>
+            <button class="back">⬅ Back</button>
+        </div>
+        <div class="recipeBody">
+            <div class="reset">
+                <h1>Reset Password</h1>
+                <p style="font-size: small;">Enter your email and we'll send you instructions to reset your password.</p>
+                <div class="reset-password-form">
+                    <label><b>Email Address</b></label>
+                    <input type="text" placeholder="email" id="resetForm" style="width: 300px; height: 50px;border: 2px solid lightgray; border-radius: 10px;">
+                </div>
+                <button class="sendResetBtn">Send Reset Instructions</button>
+                <p>Remember your password? <a href="#" id="back-log">Back to Login</a></p>
+            </div>
+        </div>
+    </div>
+<script src="app.js"></script>
+</body>
+</html>

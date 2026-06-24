@@ -1,0 +1,680 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    height: 150vh;
+    background-color: #f5f5f5;
+}
+
+.companyName {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: white;
+    margin: 20px 100px;
+}
+
+.addRecipe {
+    border: none;
+    display: block;
+    color: white;
+    background-color: rgb(236, 72, 72);
+    border-radius: 50px;
+    padding: 12px 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: right;
+}
+
+#register {
+    border: none;
+    display: flex;
+    color: white;
+    background-color: rgb(236, 72, 72);
+    border-radius: 50px;
+    padding: 12px 20px;
+    text-align: center;
+    align-items: center;
+    justify-content: right;
+    margin-right: 100px;
+    cursor: pointer;
+}
+
+#login-page {
+    background: rgb(138, 92, 182);
+    color: white;
+    border-radius: 50px;
+    padding: 12px 20px;
+    border: 1px solid white;
+    align-items: center;
+    cursor: pointer;
+    justify-content: right;
+    margin-left: 700px;
+}
+
+.header1, .header2{
+    display: flex;
+    height: 80px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(45deg, rgba(95,109,217,255), rgb(92, 5, 174));
+}
+
+.recipeBody {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.caption p {
+    color: gray;
+}
+
+.recipe-cards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 50px 150px;
+    gap: 50px;
+}
+
+#cuisineType {
+    display: flex;
+    max-width: fit-content;
+    border: none;
+    color: white;
+    font-size: small;
+    border-radius: 20px;
+    padding: 10px 20px;
+    text-align: center;
+    background-color: rgba(95,109,217);
+    text-decoration: none;
+}
+
+.recipeDetails {
+    background-color: white;
+    text-align: left;
+    padding: 15px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    line-height: 15px;
+}
+
+.list, .share {
+    display: flex;
+    flex-direction: row;
+    color: rgb(68, 68, 68);
+    font-size: small;
+    justify-content: space-between;
+}
+
+.recipeCard1,.recipeCard2 {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    line-height: 0px;
+}
+
+.list {
+    border-bottom: 1px solid lightgray;
+}
+
+.searchBar, button, input {
+    display: flex;
+    padding: 5px 10px;
+    text-align: center;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+.searchSection {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.filters {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.filters button {
+    display: flex;
+    border: 2px solid rgb(167, 167, 167);
+    padding-top: 5px;
+    height: 35px;
+    background-color: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.filters button:hover {
+    background-color: rgba(95,109,217);
+    color: white;
+    border: none;
+}
+
+.filters button.active {
+    background-color: rgba(95,109,217);
+    border: none;
+    color: white;
+}
+
+
+.back {
+    margin-right: 100px;
+    background: rgb(138, 92, 182);
+    color: white;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.titleRecipe {
+    display: flex;
+    flex-direction: column;
+    border: none;
+    box-shadow: 10% black;
+    border-radius: 15px;
+    justify-content: center;
+    text-align: center;
+    background-color: white;
+    width: 60%;
+    height: 100%;
+    margin: 20px 300px;
+    line-height: 10px;
+    padding-top: 20px;
+}
+
+.login, .register,.reset {
+    display: flex;
+    flex-direction: column;
+    border: none;
+    box-shadow: 10% black;
+    border-radius: 15px;
+    justify-content: center;
+    text-align: center;
+    background-color: white;
+    width: 25%;
+    height: auto;
+    line-height: 15px;
+    align-items: center;
+    margin: 30px 575px;
+    padding: 30px;
+}
+
+.login-form, .register-form, .reset-password-form {
+    margin-top: 10px;
+}
+
+#login-form1, #login-form2, #register-form1, #register-form2, #register-form3 {
+    line-height: 0%;
+}
+
+.loginBtn, .createBtn, .sendResetBtn {
+    margin-top: 30px;
+    margin-bottom: 20px;
+    border: none;
+    width: 300px;
+    height: 40px;
+    color: white;
+    justify-content: center;
+    background: linear-gradient(45deg, rgba(95,109,217,255), rgb(92, 5, 174));
+    cursor: pointer;
+    font-weight: bolder;
+}
+
+#forgotPassword, #noAcc, #already-log, #back-log {
+    text-decoration: none;
+    color: rgb(101, 101, 243);
+    font-weight: bolder;
+}
+
+#basicInfo {
+    text-align: left;
+    margin-left: 20px;
+    margin-right: 5px;
+    margin-top: 20px;
+    margin-bottom: 0px;
+    line-height: 0;
+}
+
+#cookie {
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    text-align: left;
+    padding: 10px;
+    width: 97%;
+}
+
+.sections {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#section p, input {
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+}
+
+#section {
+    margin-right: 5px;
+}
+#input-type {
+    border-radius: 5px;
+}
+
+#newCuisine {
+    width: 400px;
+    height: 40px;
+    border: 1px solid lightgrey;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin-right: 5px;
+}
+
+#textArea, #tips {
+    display: flex;
+    width: 99%;
+    padding: 10px;
+    height: 80px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+.text {
+    flex-direction: column;
+    align-items: center;
+    justify-content: left;
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+#basicInfo-recipe {
+    flex-direction: column;
+    justify-content: left;
+    align-items: center;
+    text-align: left;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.timesSection {
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+}
+
+.times, input{
+    display: flex;
+    margin-right: 0px;
+}
+.difficulty {
+    margin-bottom: 30px;
+    border-bottom: 2px solid lightgray;
+}
+.totalSection {
+    border-bottom: 2px solid lightgray;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.ingredients {
+    justify-content: left;
+    align-items: center;
+    text-align: left;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid lightgray;
+}
+
+.ing-type {
+    display: flex;
+    gap: 20px;
+    flex-direction: row;
+}
+
+#add-ing {
+    margin-top: 20px;
+    padding: 10px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: rgb(30, 180, 100);
+    margin-bottom: 30px;
+}
+
+.textClass {
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    gap: 10px;
+    align-items: top;
+}
+
+#textArea1 {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    height: 80px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.instruct-recipe {
+    text-align: left;
+    margin-left: 20px;
+    margin-right: 20px;
+    border-bottom: 2px solid lightgray;
+    margin-bottom: 30px;
+}
+
+#add-step {
+    padding: 10px;
+    width: 100px;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    background-color: rgb(30, 180, 100);
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+
+.optional {
+    justify-content: left;
+    text-align: left;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 5px;
+}
+
+.diet {
+    display: flex;
+    text-align: left;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid lightgrey;
+}
+
+#labelCheck, label{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: center;
+    justify-content: left;
+    margin-top: 5px;
+    margin-bottom: 30px;
+}
+
+#labelInput {
+    cursor: pointer;
+}
+
+#create-recipe {
+    margin-top: 30px;
+    margin-left: 37%;
+    margin-bottom: 20px;
+    border: none;
+    width: 225px;
+    height: 40px;
+    justify-content: center;
+    background: linear-gradient(45deg, rgba(95,109,217,255), rgb(92, 5, 174));
+    cursor: pointer;
+}
+
+
+.header3, .header4, .header5 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(45deg, rgba(95,109,217,255), rgb(81, 4, 153));
+    height: 80px;
+    padding: 0 80px;
+    color: white;
+}
+
+.companyName {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navButtons {
+    display: flex;
+    gap: 15px;
+}
+
+.backBtn {
+    border: none;
+    padding: 10px 18px;
+    margin-right: 100px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.backBtn {
+    background: rgb(95, 102, 200);
+    color: white;
+    border: 1px solid white;
+}
+
+.recipe-sec {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 200px;
+    background: linear-gradient(45deg, rgba(95,109,217), rgb(81, 4, 153));
+    justify-content: left;
+    color: white;
+}
+
+.recipeHeader p {
+    color: white;
+}
+.recipeHeader h1 {
+    margin: 0;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.tag {
+    background: rgb(110, 116, 195);
+    padding: 5px 15px;
+    border: 1px solid white;
+    border-radius: 20px;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.likeBtn, .shareBtn {
+    border: 1px solid white;
+    margin-top: 20px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    color: white;
+    background: rgb(110, 116, 195);
+}
+
+.like-share {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.recipeContent {
+    display: flex;
+    margin-left: 30px;
+    gap: 30px;
+    padding: 40px;
+}
+
+.leftSection {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.rightSection {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#p-card {
+    border: none;
+    border-left: 3px solid rgb(95, 95, 228);
+    padding: 20px;
+    background-color: rgb(250, 248, 248);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+.card h3 {
+    margin-top: 0;
+    border-bottom: 3px solid rgb(95, 95, 228);
+    padding-bottom: 10px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 75px;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid lightgray;
+}
+
+.commentBtn {
+    margin-top: 10px;
+    padding: 8px 12px;
+    border: none;
+    background: linear-gradient(45deg, rgba(95,109,217,255), rgb(81, 4, 153));
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.comment {
+    margin-top: 20px;
+    padding: 10px;
+    border-left: 3px solid rgb(95, 95, 228);
+    background-color: rgb(250, 248, 248);
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#commentDate {
+    display: flex;
+    line-height: 0px;
+    margin-top: 10px;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.infoCard p {
+    margin: 8px 0;
+}
+
+.infoCard {
+    width: 350px;
+}
+.tagGreen {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 100px;
+    margin-right: 90px;
+    background: #27ae60;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 14px;
+    height: 30px;
+    cursor: pointer;
+}
+
+#p-info1, #p-info2 {
+    width: 275px;
+    line-height: 1;
+    border: none;
+    padding: 20px 30px;
+    text-align: center;
+    flex-direction: column;
+    background-color: rgb(250, 248, 248);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#p-info4, #p-info3 {
+    width: 225px;
+    line-height: 1;
+    border: none;
+    padding: 30px 25px;
+    text-align: center;
+    flex-direction: column;
+    background-color: rgb(250, 248, 248);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.pInfo-1 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+}
+
+.pInfo-2 {
+    display: flex;
+    margin-top: 20px;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+}
+
+.userButton {
+    border: 2px solid white;
+    background-color: transparent;
+    margin-right: 100px;
+    border-radius: 15px;
+    color: white;
+}
+
+.userPopover p {
+  margin: 5px 0;
+  cursor: pointer;
+  color: #333;
+}
+
+.userPopover p:hover {
+  color: #5a39f2;
+}
